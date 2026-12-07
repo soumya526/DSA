@@ -18,6 +18,7 @@
 | [0455-assign-cookies](https://github.com/soumya526/DSA/tree/master/0455-assign-cookies) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
 | [1480-running-sum-of-1d-array](https://github.com/soumya526/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/soumya526/DSA/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
+| [1672-richest-customer-wealth](https://github.com/soumya526/DSA/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
 | ------- |
