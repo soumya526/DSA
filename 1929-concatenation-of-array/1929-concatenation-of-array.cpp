@@ -4,11 +4,8 @@ public:
         int n=nums.size();
         vector<int>s;
         for(int i=0;i<n;i++){
-            s.push_back(nums[i]);
+            nums.push_back(nums[i]);
         }
-        for(int i=0;i<n;i++){
-            s.push_back(nums[i]);
-        }
-        return s;
+        return nums;
     }
 };
