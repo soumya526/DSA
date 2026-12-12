@@ -11,6 +11,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/soumya526/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/soumya526/DSA/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/soumya526/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/soumya526/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/soumya526/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/soumya526/DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/soumya526/DSA/tree/master/0283-move-zeroes) |
@@ -143,6 +144,7 @@
 | ------- |
 | [0078-subsets](https://github.com/soumya526/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/soumya526/DSA/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/soumya526/DSA/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/soumya526/DSA/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/soumya526/DSA/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
