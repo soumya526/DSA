@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/soumya526/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/soumya526/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
@@ -43,6 +44,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/soumya526/DSA/tree/master/0242-valid-anagram) |
@@ -228,4 +230,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/soumya526/DSA/tree/master/0169-majority-element) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
