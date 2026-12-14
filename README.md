@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/soumya526/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/soumya526/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
@@ -31,6 +32,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/soumya526/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/soumya526/DSA/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/soumya526/DSA/tree/master/0205-isomorphic-strings) |
@@ -48,6 +50,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0205-isomorphic-strings](https://github.com/soumya526/DSA/tree/master/0205-isomorphic-strings) |
@@ -115,6 +118,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/soumya526/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/soumya526/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/soumya526/DSA/tree/master/0242-valid-anagram) |
