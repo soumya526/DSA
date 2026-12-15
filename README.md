@@ -27,6 +27,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/soumya526/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/soumya526/DSA/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/soumya526/DSA/tree/master/1929-concatenation-of-array) |
+| [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@
 | [0389-find-the-difference](https://github.com/soumya526/DSA/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/soumya526/DSA/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soumya526/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## String
 |  |
 | ------- |
@@ -88,6 +90,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/soumya526/DSA/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/soumya526/DSA/tree/master/0441-arranging-coins) |
+| [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
 |  |
 | ------- |
@@ -111,6 +114,7 @@
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/soumya526/DSA/tree/master/1672-richest-customer-wealth) |
+| [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
 | ------- |
