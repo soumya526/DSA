@@ -53,6 +53,7 @@
 | [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
+| [0125-valid-palindrome](https://github.com/soumya526/DSA/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/soumya526/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/soumya526/DSA/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soumya526/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -95,6 +96,7 @@
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/soumya526/DSA/tree/master/0086-partition-list) |
+| [0125-valid-palindrome](https://github.com/soumya526/DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/soumya526/DSA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soumya526/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/soumya526/DSA/tree/master/0349-intersection-of-two-arrays) |
