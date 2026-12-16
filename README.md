@@ -88,6 +88,7 @@
 | [0002-add-two-numbers](https://github.com/soumya526/DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/soumya526/DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/soumya526/DSA/tree/master/0412-fizz-buzz) |
@@ -97,6 +98,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/soumya526/DSA/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
