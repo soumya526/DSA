@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/soumya526/DSA/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/soumya526/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/soumya526/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -110,6 +111,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/soumya526/DSA/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/soumya526/DSA/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/soumya526/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/soumya526/DSA/tree/master/0125-valid-palindrome) |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/soumya526/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/soumya526/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/soumya526/DSA/tree/master/0217-contains-duplicate) |
@@ -240,6 +243,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/soumya526/DSA/tree/master/0455-assign-cookies) |
 ## String Matching
 |  |
@@ -276,4 +280,8 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/soumya526/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/soumya526/DSA/tree/master/0643-maximum-average-subarray-i) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
