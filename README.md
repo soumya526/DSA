@@ -29,6 +29,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soumya526/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/soumya526/DSA/tree/master/0455-assign-cookies) |
 | [0643-maximum-average-subarray-i](https://github.com/soumya526/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/soumya526/DSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
 | [0977-squares-of-a-sorted-array](https://github.com/soumya526/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/soumya526/DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -140,6 +141,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/soumya526/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/soumya526/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/soumya526/DSA/tree/master/0441-arranging-coins) |
+| [0704-binary-search](https://github.com/soumya526/DSA/tree/master/0704-binary-search) |
 ## Sorting
 |  |
 | ------- |
