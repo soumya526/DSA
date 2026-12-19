@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/soumya526/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/soumya526/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/soumya526/DSA/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/soumya526/DSA/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/soumya526/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -135,6 +136,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/soumya526/DSA/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/soumya526/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/soumya526/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/soumya526/DSA/tree/master/0349-intersection-of-two-arrays) |
