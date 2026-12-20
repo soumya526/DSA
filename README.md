@@ -99,6 +99,7 @@
 | [0009-palindrome-number](https://github.com/soumya526/DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/soumya526/DSA/tree/master/0069-sqrtx) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/soumya526/DSA/tree/master/0412-fizz-buzz) |
@@ -139,6 +140,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/soumya526/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/soumya526/DSA/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/soumya526/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/soumya526/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/soumya526/DSA/tree/master/0278-first-bad-version) |
@@ -293,4 +295,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/soumya526/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
