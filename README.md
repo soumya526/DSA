@@ -85,9 +85,11 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
+| [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/soumya526/DSA/tree/master/0303-range-sum-query-immutable) |
 ## Prefix Sum
 |  |
@@ -206,6 +208,7 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/soumya526/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Depth-First Search
 |  |
