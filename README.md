@@ -64,6 +64,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/soumya526/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/soumya526/DSA/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/soumya526/DSA/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
@@ -82,6 +83,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 ## Design
 |  |
@@ -301,4 +303,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/soumya526/DSA/tree/master/0069-sqrtx) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
