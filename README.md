@@ -30,6 +30,7 @@
 | [0414-third-maximum-number](https://github.com/soumya526/DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soumya526/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/soumya526/DSA/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/soumya526/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/soumya526/DSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
@@ -57,6 +58,7 @@
 | [0389-find-the-difference](https://github.com/soumya526/DSA/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/soumya526/DSA/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soumya526/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## String
 |  |
@@ -87,6 +89,7 @@
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/soumya526/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
@@ -312,4 +315,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
