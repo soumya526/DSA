@@ -90,6 +90,7 @@
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/soumya526/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
@@ -124,6 +125,7 @@
 | [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/soumya526/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soumya526/DSA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
@@ -136,6 +138,7 @@
 | [0125-valid-palindrome](https://github.com/soumya526/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/soumya526/DSA/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/soumya526/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/soumya526/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/soumya526/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soumya526/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -191,6 +194,7 @@
 | [0141-linked-list-cycle](https://github.com/soumya526/DSA/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/soumya526/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soumya526/DSA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/soumya526/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Backtracking
 |  |
