@@ -133,6 +133,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/soumya526/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/soumya526/DSA/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/soumya526/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/soumya526/DSA/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/soumya526/DSA/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/soumya526/DSA/tree/master/0088-merge-sorted-array) |
@@ -191,6 +192,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/soumya526/DSA/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/soumya526/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/soumya526/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0086-partition-list](https://github.com/soumya526/DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/soumya526/DSA/tree/master/0141-linked-list-cycle) |
