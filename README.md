@@ -62,6 +62,7 @@
 | [0409-longest-palindrome](https://github.com/soumya526/DSA/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/soumya526/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/soumya526/DSA/tree/master/0496-next-greater-element-i) |
+| [0567-permutation-in-string](https://github.com/soumya526/DSA/tree/master/0567-permutation-in-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## String
 |  |
@@ -85,6 +86,7 @@
 | [0409-longest-palindrome](https://github.com/soumya526/DSA/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/soumya526/DSA/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/soumya526/DSA/tree/master/0459-repeated-substring-pattern) |
+| [0567-permutation-in-string](https://github.com/soumya526/DSA/tree/master/0567-permutation-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -153,6 +155,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/soumya526/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/soumya526/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/soumya526/DSA/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/soumya526/DSA/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/soumya526/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/soumya526/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Matrix
@@ -330,6 +333,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/soumya526/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/soumya526/DSA/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/soumya526/DSA/tree/master/0643-maximum-average-subarray-i) |
 ## Bubble Sort
 |  |
