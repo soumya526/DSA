@@ -112,6 +112,7 @@
 | [0013-roman-to-integer](https://github.com/soumya526/DSA/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/soumya526/DSA/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/soumya526/DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/soumya526/DSA/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -127,6 +128,7 @@
 | [0050-powx-n](https://github.com/soumya526/DSA/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/soumya526/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/soumya526/DSA/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/soumya526/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
@@ -228,6 +230,7 @@
 | [0078-subsets](https://github.com/soumya526/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/soumya526/DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/soumya526/DSA/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/soumya526/DSA/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/soumya526/DSA/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/soumya526/DSA/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
