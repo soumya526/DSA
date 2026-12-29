@@ -34,6 +34,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/soumya526/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/soumya526/DSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/soumya526/DSA/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/soumya526/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0977-squares-of-a-sorted-array](https://github.com/soumya526/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/soumya526/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/soumya526/DSA/tree/master/1672-richest-customer-wealth) |
@@ -311,6 +312,7 @@
 | [0053-maximum-subarray](https://github.com/soumya526/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/soumya526/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/soumya526/DSA/tree/master/0746-min-cost-climbing-stairs) |
 ## Divide and Conquer
 |  |
 | ------- |
