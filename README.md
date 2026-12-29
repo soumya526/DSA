@@ -117,6 +117,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soumya526/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/soumya526/DSA/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/soumya526/DSA/tree/master/0441-arranging-coins) |
+| [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/soumya526/DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
 |  |
@@ -128,6 +129,7 @@
 | [0206-reverse-linked-list](https://github.com/soumya526/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/soumya526/DSA/tree/master/0326-power-of-three) |
+| [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -305,6 +307,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/soumya526/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/soumya526/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -343,4 +346,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/soumya526/DSA/tree/master/0141-linked-list-cycle) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/soumya526/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
