@@ -94,6 +94,7 @@
 | [0020-valid-parentheses](https://github.com/soumya526/DSA/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/soumya526/DSA/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/soumya526/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/soumya526/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/soumya526/DSA/tree/master/0234-palindrome-linked-list) |
@@ -255,6 +256,7 @@
 | ------- |
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/soumya526/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/soumya526/DSA/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
@@ -284,11 +286,13 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Greedy
 |  |
