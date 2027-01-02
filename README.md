@@ -257,6 +257,7 @@
 | [0079-word-search](https://github.com/soumya526/DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/soumya526/DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/soumya526/DSA/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/soumya526/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/soumya526/DSA/tree/master/0210-course-schedule-ii) |
@@ -266,6 +267,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/soumya526/DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/soumya526/DSA/tree/master/0101-symmetric-tree) |
 | [0207-course-schedule](https://github.com/soumya526/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/soumya526/DSA/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
@@ -289,6 +291,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/soumya526/DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/soumya526/DSA/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
@@ -296,6 +299,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumya526/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/soumya526/DSA/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/soumya526/DSA/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/soumya526/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/soumya526/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Greedy
